@@ -19,7 +19,7 @@
 * Users can view friends list in dashboard (grouped by month)
 * Users can click on a friend and view their information in dashboard
 * Users can click on a friend and view their public wishes in dashboard
-* Users can see their claimed wishes in dashboard <br/>
+* Users can see their claimed wishes in dashboard<br>
 * Bonus - display a calendar with friends' birthday on it
 * Bonus - Allow users add non-user people's birthday
 * Bonus - display progress information of a claimed wish (purchased, sent and delivered)
@@ -33,7 +33,6 @@
 
 ## 6. Settings
 * Users can update their birthday, display-name, email and password
-
 * Bonus - Users can upload an avatar image
 
 ## 7. Bonus - Gift Store
