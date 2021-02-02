@@ -39,3 +39,5 @@
 * Connect to an eCommerce api
 * Allow users to search for products
 * Allow users to add product as a wish
+
+## 8. Bonus - animated UI effects
