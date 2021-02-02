@@ -1,1 +1,1 @@
-Welcome to the capstone-make-a-wish wiki!
+Welcome to the Make-a-Wish wiki!
