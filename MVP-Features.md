@@ -11,9 +11,9 @@
 * Users can create a wish of gift
 * Users can keep a wish private or public
 * Users can view friends' public wishes and claim up to 3 wishes
-* Claimed wishes will be put into locked state
-* Users can edit a wish if the wish is not in the locked state
-* Users can delete a wish if the wish is not in the locked state
+* Claimed wishes will be put into locked status
+* Users can edit a wish if the wish is not in the locked status
+* Users can delete a wish if the wish is not in the locked status
 
 ## 4. Dashboard
 * Users can view friends list in dashboard (grouped by month)
