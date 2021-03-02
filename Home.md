@@ -1,4 +1,9 @@
 Welcome to the Make-a-Wish wiki!
 
-Make-a-Wish is a birthday reminder app that allow users to make wishes (post items that they want as birthday gifts). A user can also fulfill their friends' wishes by choosing items from the wish list and prepare the gift for their dear friends! 
+## [MVP Features](https://github.com/Kimi-Zou/capstone-make-a-wish/wiki/MVP-Features)
+## [Planned Technologies](https://github.com/Kimi-Zou/capstone-make-a-wish/wiki/Planned-Technologies)
+## [Database Schema](https://github.com/Kimi-Zou/capstone-make-a-wish/wiki/Database-Schema)
+## [API Routes](https://github.com/Kimi-Zou/capstone-make-a-wish/wiki/API-Routes)
+## [Wireframes](https://github.com/Kimi-Zou/capstone-make-a-wish/wiki/Wireframe)
+
  
